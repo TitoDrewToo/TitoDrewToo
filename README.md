@@ -22,7 +22,7 @@ The platform is also proof-of-work for configurable document-to-output systems: 
 Repo: https://github.com/TitoDrewToo/AVInt
 
 ### Chroma Fairy
-Commissioned digital gallery and artist-business platform for Samantha Ty. Chroma Fairy combines an immersive, motion-led public gallery with an original-art shop, artwork inquiries, commissions, a studio journal, and a role-gated Smart Studio where the artist can manage catalogue content, images, blog entries, customers, sales, scheduling, and insights without developer intervention.
+Commissioned digital gallery and artist-business platform. Chroma Fairy combines an immersive, motion-led public gallery with an original-art shop, artwork inquiries, commissions, a studio journal, and a role-gated Smart Studio where the artist can manage catalogue content, images, blog entries, customers, sales, scheduling, and insights without developer intervention.
 
 **Engineering:** Public storefront · role-based studio access · catalogue and content management · image storage · inquiry and sales workflows · analytics dashboard
 
