@@ -22,11 +22,13 @@ The platform is also proof-of-work for configurable document-to-output systems: 
 Repo: https://github.com/TitoDrewToo/AVInt
 
 ### Chroma Fairy
-Immersive contemporary artist platform for Samantha Ty — a living online gallery with curated collections, exhibitions, press, commissions, artwork inquiries, and studio workflows for managing the catalogue and client relationships.
+Commissioned digital gallery and artist-business platform for Samantha Ty. Chroma Fairy combines an immersive, motion-led public gallery with an original-art shop, artwork inquiries, commissions, a studio journal, and a role-gated Smart Studio where the artist can manage catalogue content, images, blog entries, customers, sales, scheduling, and insights without developer intervention.
 
-**Tech:** Next.js · React · TypeScript · Supabase · WebGL and motion design · responsive media systems
+**Engineering:** Public storefront · role-based studio access · catalogue and content management · image storage · inquiry and sales workflows · analytics dashboard
 
-Live build: https://www.avintph.com/products/chroma-fairy
+**Tech:** Next.js · React · TypeScript · Supabase · PostgreSQL · WebGL and motion design · responsive media systems
+
+Live build: https://www.chromafairy.com
 
 ### Hooper
 Real-time basketball community platform — live player check-ins, court discovery, location-aware coordination, and threaded messaging.
