@@ -21,7 +21,7 @@ Claude connects through the AVIntelligence Smart Storage MCP connector, so users
 
 **Tech:** Next.js · React · TypeScript · Supabase · PostgreSQL · AI extraction pipelines · analytics dashboards
 
-Repo: https://github.com/TitoDrewToo/AVInt
+Live: https://www.avintph.com · Source is private (production SaaS); CI runs 84 test suites plus a golden end-to-end account on every change. Code walkthrough on request.
 
 ### Chroma Fairy
 Commissioned digital gallery and artist-business platform. Chroma Fairy combines an immersive, motion-led public gallery with an original-art shop, artwork inquiries, commissions, a studio journal, and a role-gated Smart Studio where the artist can manage catalogue content, images, blog entries, customers, sales, scheduling, and insights without developer intervention.
